@@ -1,0 +1,77 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNJN8u+Z9nwhwLjC9KYiYmS",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/aksharaminny-source/Innomatics_GenAI_Test/blob/main/Innomatics_GenAI_Test%20.%20ipynb\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 5,
+      "metadata": {
+        "id": "WB1oAVfS0X2F"
+      },
+      "outputs": [],
+      "source": [
+        "# Innomatics Advanced GenAI Internship Entrance Test\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "import pandas as pd\n",
+        "import numpy as np\n",
+        "print(\"Innomatics GenAI Entrance Test Notebook\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "u7KYP1QG0y0e",
+        "outputId": "1aeb9bb4-3d1f-4166-f707-3e81fb479876"
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Innomatics GenAI Entrance Test Notebook\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "## Description"
+      ],
+      "metadata": {
+        "id": "A2xJnV7Q1J26"
+      },
+      "execution_count": 7,
+      "outputs": []
+    }
+  ]
+}
